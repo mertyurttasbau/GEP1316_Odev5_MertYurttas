@@ -20,8 +20,7 @@ Tüm dosyaların doğru çalışması için aşağıdaki dosyalar aynı dizin i�
 
 ## Öne Çıkan Bağlantılar
 
-- **Önceki Portfolyo Web Sitesi:** [https://mertyurttasbau.github.io/mert-yurttas-portfolyo/](https://mertyurttasbau.github.io/mert-yurttas-portfolyo/)
-- **GitHub Deposu:** `[GitHub depo bağlantınızı buraya ekleyin]`
+- **GitHub Deposu:** 'https://github.com/mertyurttasbau/GEP1316_Odev5_MertYurttas.git'
 
 ---
 
