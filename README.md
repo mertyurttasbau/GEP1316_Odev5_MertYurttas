@@ -21,7 +21,7 @@ Tüm dosyaların doğru çalışması için aşağıdaki dosyalar aynı dizin i�
 ## Öne Çıkan Bağlantılar
 
 - **GitHub Deposu:** 'https://github.com/mertyurttasbau/GEP1316_Odev5_MertYurttas.git'
-- **Kişisel Tanıtım Sayfam:** 'https://mertyurttasbau.github.io/GEP1316_Odev5_MertYurttas/'
+- **Kişisel Tanıtım Sayfam:** '[https://mertyurttasbau.github.io/GEP1316_Odev5_MertYurttas/](https://mertyurttasbau.github.io/GEP1316_Odev5_MertYurttas/)'
 
 ---
 
